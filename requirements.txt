@@ -1,0 +1,7 @@
+# Core: Python 3.9+ standard library only. Nothing to install.
+
+# Optional: local embeddings for semantic retrieval (--embeddings)
+# sentence-transformers>=2.2
+
+# Optional: LLM phrasing of the final answer (--llm). Uses urllib from the
+# standard library, so no package is needed; only OPENAI_API_KEY is.
